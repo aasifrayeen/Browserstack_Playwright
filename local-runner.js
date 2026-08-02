@@ -132,7 +132,6 @@ async function translateToEnglish(text) {
     return text; // Fallback to original text on failure
   }
 }
-// Helper function to count and print words repeated more than twice
 function analyzeRepeatedWords(headers) {
   const wordCounts = {};
 

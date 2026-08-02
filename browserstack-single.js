@@ -3,18 +3,12 @@ const fs = require('fs');
 const path = require('path');
 const cp = require('child_process');
 
-// Used to get the installed Playwright version on your machine. The same
-// needs to be passed to BrowserStack so it can do proper request/response
-// mapping if the client and server Playwright versions differ.
 const clientPlaywrightVersion = cp
   .execSync('npx playwright --version')
   .toString()
   .trim()
   .split(' ')[1];
 
-// Debug: confirm this actually captured a clean version number like "1.47.2".
-// If this prints "undefined" or something with extra text, that's the bug -
-// npx likely printed an install prompt/banner before the version line.
 console.log('[debug] Detected local Playwright version:', clientPlaywrightVersion);
 
 async function runProcess() {
@@ -22,8 +16,7 @@ async function runProcess() {
   const translatedHeaders = [];
 
   try {
-    // --- BrowserStack connection (this is the only structural change from
-    // the local version: chromium.connect() instead of chromium.launch()) ---
+
     const caps = {
       browser: 'playwright-chromium',
       os: 'os x',
@@ -50,7 +43,6 @@ async function runProcess() {
         JSON.stringify(caps)
       )}`,
     });
-    // --- everything below this line is identical to the local script ---
 
     const context = await browser.newContext();
     const page = await context.newPage();

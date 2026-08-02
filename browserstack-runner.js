@@ -1,17 +1,3 @@
-/**
- * browserstack-runner.js
- *
- * Runs the SAME pipeline as local-runner.js (unchanged selectors/logic),
- * but each of the 5 sessions connects to a BrowserStack browser instead
- * of launching one locally, and they all run concurrently via Promise.all.
- *
- * Requires:
- *   BROWSERSTACK_USERNAME / BROWSERSTACK_ACCESS_KEY set as env vars
- *   npm i playwright
- *
- * Run: node browserstack-runner.js
- */
-
 const { chromium, firefox, webkit, devices } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -19,7 +5,6 @@ const { sessions } = require('./browserstack.capabilities');
 
 const BROWSER_TYPES = { chromium, firefox, webkit };
 
-// --- unchanged helper functions from the original script -----------------
 
 async function translateToEnglish(text) {
   if (!text || text === 'No title found') return text;
@@ -66,7 +51,6 @@ function analyzeRepeatedWords(headers, tag) {
   }
 }
 
-// --- BrowserStack connection helper ---------------------------------------
 
 async function connectToBrowserStack(session) {
   const browserType = BROWSER_TYPES[session.connectWith];
@@ -78,7 +62,6 @@ async function connectToBrowserStack(session) {
   return browser;
 }
 
-// --- the pipeline, same steps/selectors as local-runner.js, parameterized -
 
 async function runProcess(session) {
   const tag = `[${session.label}]`;
@@ -112,8 +95,6 @@ async function runProcess(session) {
     // Wait for the articles container to load
     await page.waitForSelector('div.z.z-hi article.c', { timeout: 200000 });
 
-    // Ensure target folder exists - one subfolder per session so parallel
-    // threads don't overwrite each other's images.
     const targetDir = path.join(process.cwd(), 'output', 'images', session.label);
     if (!fs.existsSync(targetDir)) {
       fs.mkdirSync(targetDir, { recursive: true });
@@ -181,8 +162,6 @@ async function runProcess(session) {
 
     analyzeRepeatedWords(translatedHeaders, tag);
 
-    // Mark the BrowserStack session as "passed" so it shows correctly in
-    // the Automate dashboard.
     await page.evaluate(
       _ => {},
       `browserstack_executor: ${JSON.stringify({
@@ -206,7 +185,6 @@ async function runProcess(session) {
         );
       }
     } catch (_) {
-      /* ignore secondary failure while marking status */
     }
     return { label: session.label, ok: false, error: error.message };
   } finally {

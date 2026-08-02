@@ -1,23 +1,3 @@
-/**
- * browserstack.capabilities.js
- *
- * 5 sessions used for the parallel cross-browser run, via BrowserStack's
- * raw Playwright CDP endpoint (wss://cdp.browserstack.com/playwright).
- *
- * That endpoint supports these `browser` values only:
- *   'chrome' | 'edge' | 'playwright-chromium' | 'playwright-firefox' | 'playwright-webkit'
- * (BrowserStack docs: https://www.browserstack.com/docs/automate/playwright/set-browser-options)
- *
- * True *real* mobile devices (physical phones) for raw-script Playwright
- * currently require BrowserStack's Playwright Test SDK + playwright.config.js
- * project setup, which is a different execution model than this script.
- * The officially documented way to cover "mobile" with a plain CDP-connect
- * script like this one is to run BrowserStack's desktop Chromium/WebKit and
- * emulate the device with Playwright's built-in device descriptors
- * (BrowserStack's own sample does exactly this for Pixel 5 - see
- * https://github.com/browserstack/playwright-browserstack/blob/master/sample_test_on_Pixel.js).
- * That's the approach used below for the two "mobile" entries.
- */
 
 const cp = require('child_process');
 
@@ -41,9 +21,7 @@ function baseCaps(name) {
   };
 }
 
-// Each entry: which Playwright BrowserType to use to .connect(), the caps
-// to send, and (for the emulated-mobile entries) a device descriptor name
-// from Playwright's built-in `devices` list to apply via newContext().
+
 const sessions = [
   {
     label: 'Windows11_Chrome',
