@@ -1,0 +1,20 @@
+{
+  "name": "elpais-opinion-scraper-browserstack",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "local": "node local-runner.js",
+    "browserstack": "node browserstack-runner.js",
+    "browserstack:single": "node browserstack-single.js",
+    "postinstall": "npm update browserstack-node-sdk",
+    "local-browserstack": "browserstack-node-sdk node local-runner.js",
+    "browserstack-browserstack": "browserstack-node-sdk node browserstack-runner.js",
+    "browserstack:single-browserstack": "browserstack-node-sdk node browserstack-single.js"
+  },
+  "dependencies": {
+    "playwright": "1.47.2"
+  },
+  "devDependencies": {
+    "browserstack-node-sdk": "^1.65.0"
+  }
+}

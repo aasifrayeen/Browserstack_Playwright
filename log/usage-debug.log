@@ -1,0 +1,79 @@
+2026-08-02 23:39:36 - [32minfo[39m: Creating configuration file...
+2026-08-02 23:39:36 - [34mdebug[39m: requireModuleV3 :: module - @playwright/test/package.json, package - @playwright/test
+2026-08-02 23:39:36 - [34mdebug[39m: Unable to resolve module with requireModuleV3 with error: Error: Cannot find module '@playwright/test'
+Require stack:
+- D:\elpais-playwright-bstack\node_modules\browserstack-node-sdk\src\helpers\helper.js
+- D:\elpais-playwright-bstack\node_modules\browserstack-node-sdk\src\bin\setup.js
+2026-08-02 23:39:36 - [34mdebug[39m: requireModuleV2 :: module - @playwright/test/package.json, package - @playwright/test
+2026-08-02 23:39:36 - [34mdebug[39m: Getting @playwright/test/package.json from D:\elpais-playwright-bstack
+2026-08-02 23:39:36 - [34mdebug[39m: @playwright/test/package.json doesn't exist at D:\elpais-playwright-bstack
+2026-08-02 23:39:36 - [34mdebug[39m: Getting @playwright/test/package.json from path D:\elpais-playwright-bstack
+2026-08-02 23:39:36 - [34mdebug[39m: Getting @playwright/test/package.json from null
+2026-08-02 23:39:36 - [34mdebug[39m: Error while loading package. Error: @playwright/test/package.json doesn't exist.
+2026-08-02 23:39:36 - [34mdebug[39m: requireModuleV3 :: module - selenium-webdriver/package.json, package - selenium-webdriver
+2026-08-02 23:39:36 - [34mdebug[39m: Unable to resolve module with requireModuleV3 with error: Error: Cannot find module 'selenium-webdriver'
+Require stack:
+- D:\elpais-playwright-bstack\node_modules\browserstack-node-sdk\src\helpers\helper.js
+- D:\elpais-playwright-bstack\node_modules\browserstack-node-sdk\src\bin\setup.js
+2026-08-02 23:39:36 - [34mdebug[39m: requireModuleV2 :: module - selenium-webdriver/package.json, package - selenium-webdriver
+2026-08-02 23:39:36 - [34mdebug[39m: Getting selenium-webdriver/package.json from D:\elpais-playwright-bstack
+2026-08-02 23:39:36 - [34mdebug[39m: selenium-webdriver/package.json doesn't exist at D:\elpais-playwright-bstack
+2026-08-02 23:39:36 - [34mdebug[39m: Getting selenium-webdriver/package.json from path D:\elpais-playwright-bstack
+2026-08-02 23:39:36 - [34mdebug[39m: Getting selenium-webdriver/package.json from null
+2026-08-02 23:39:36 - [34mdebug[39m: Error while loading package. Error: selenium-webdriver/package.json doesn't exist.
+2026-08-02 23:39:36 - [34mdebug[39m: requireModuleV3 :: module - selenium-webdriver/package.json, package - selenium-webdriver
+2026-08-02 23:39:36 - [34mdebug[39m: Unable to resolve module with requireModuleV3 with error: Error: Cannot find module 'selenium-webdriver'
+Require stack:
+- D:\elpais-playwright-bstack\node_modules\browserstack-node-sdk\src\helpers\helper.js
+- D:\elpais-playwright-bstack\node_modules\browserstack-node-sdk\src\bin\setup.js
+2026-08-02 23:39:36 - [34mdebug[39m: requireModuleV2 :: module - selenium-webdriver/package.json, package - selenium-webdriver
+2026-08-02 23:39:36 - [34mdebug[39m: Getting selenium-webdriver/package.json from D:\elpais-playwright-bstack
+2026-08-02 23:39:36 - [34mdebug[39m: selenium-webdriver/package.json doesn't exist at D:\elpais-playwright-bstack
+2026-08-02 23:39:36 - [34mdebug[39m: Getting selenium-webdriver/package.json from path D:\elpais-playwright-bstack
+2026-08-02 23:39:36 - [34mdebug[39m: Getting selenium-webdriver/package.json from null
+2026-08-02 23:39:36 - [34mdebug[39m: Error while loading package. Error: selenium-webdriver/package.json doesn't exist.
+2026-08-02 23:39:36 - [34mdebug[39m: Firing SDK event for funnel data: {"userName":"[REDACTED]","accessKey":"[REDACTED]","event_type":"SDKSetup","detectedFramework":"","optimalHubUrl":[],"event_properties":{"testhub_uuid":"","product_map":{"observability":true,"accessibility":false,"percy":false,"sr_automation":false,"automate":true,"app_automate":false,"lts":false,"central_scanner":false,"lcnc":false},"productMap":{"observability":true,"accessibility":false,"percy":false,"sr_automation":false,"automate":true,"app_automate":false,"lts":false,"central_scanner":false,"lcnc":false},"language_framework":"node-setup","referrer":"nodeagent/1.65.0","frameworkVersion":null,"automationFramework":"selenium","automationFrameworkVersion":null,"language":"nodejs","languageVersion":"v24.18.1","product":["automate","observability"],"buildName":"browserstack build","buildIdentifier":"#${BUILD_NUMBER}","os":"Windows_NT","hostname":"Aasif","isCLIEnabled":false,"seleniumVersion":null}}
+2026-08-02 23:39:36 - [32minfo[39m: Adding new script(s) in package.json...
+2026-08-02 23:39:36 - [32minfo[39m: Setup completed
+2026-08-02 23:39:36 - [34mdebug[39m: Sending request to https://api.browserstack.com/sdk/v1/event
+2026-08-02 23:39:37 - [34mdebug[39m: Response from https://api.browserstack.com/sdk/v1/event: 200 OK
+2026-08-02 23:39:37 - [34mdebug[39m: API Event SDKSetup response - {"data":{"message":"SDK Event recorded successfully"},"body":"{\"message\":\"SDK Event recorded successfully\"}","statusCode":200}
+2026-08-03 00:36:43 - [32minfo[39m: Creating configuration file...
+2026-08-03 00:36:43 - [34mdebug[39m: requireModuleV3 :: module - @playwright/test/package.json, package - @playwright/test
+2026-08-03 00:36:43 - [34mdebug[39m: Unable to resolve module with requireModuleV3 with error: Error: Cannot find module '@playwright/test'
+Require stack:
+- D:\elpais-playwright-bstack\node_modules\browserstack-node-sdk\src\helpers\helper.js
+- D:\elpais-playwright-bstack\node_modules\browserstack-node-sdk\src\bin\setup.js
+2026-08-03 00:36:43 - [34mdebug[39m: requireModuleV2 :: module - @playwright/test/package.json, package - @playwright/test
+2026-08-03 00:36:43 - [34mdebug[39m: Getting @playwright/test/package.json from D:\elpais-playwright-bstack
+2026-08-03 00:36:43 - [34mdebug[39m: @playwright/test/package.json doesn't exist at D:\elpais-playwright-bstack
+2026-08-03 00:36:43 - [34mdebug[39m: Getting @playwright/test/package.json from path D:\elpais-playwright-bstack
+2026-08-03 00:36:43 - [34mdebug[39m: Getting @playwright/test/package.json from null
+2026-08-03 00:36:43 - [34mdebug[39m: Error while loading package. Error: @playwright/test/package.json doesn't exist.
+2026-08-03 00:36:43 - [34mdebug[39m: requireModuleV3 :: module - selenium-webdriver/package.json, package - selenium-webdriver
+2026-08-03 00:36:43 - [34mdebug[39m: Unable to resolve module with requireModuleV3 with error: Error: Cannot find module 'selenium-webdriver'
+Require stack:
+- D:\elpais-playwright-bstack\node_modules\browserstack-node-sdk\src\helpers\helper.js
+- D:\elpais-playwright-bstack\node_modules\browserstack-node-sdk\src\bin\setup.js
+2026-08-03 00:36:43 - [34mdebug[39m: requireModuleV2 :: module - selenium-webdriver/package.json, package - selenium-webdriver
+2026-08-03 00:36:43 - [34mdebug[39m: Getting selenium-webdriver/package.json from D:\elpais-playwright-bstack
+2026-08-03 00:36:43 - [34mdebug[39m: selenium-webdriver/package.json doesn't exist at D:\elpais-playwright-bstack
+2026-08-03 00:36:43 - [34mdebug[39m: Getting selenium-webdriver/package.json from path D:\elpais-playwright-bstack
+2026-08-03 00:36:43 - [34mdebug[39m: Getting selenium-webdriver/package.json from null
+2026-08-03 00:36:43 - [34mdebug[39m: Error while loading package. Error: selenium-webdriver/package.json doesn't exist.
+2026-08-03 00:36:43 - [34mdebug[39m: requireModuleV3 :: module - selenium-webdriver/package.json, package - selenium-webdriver
+2026-08-03 00:36:43 - [34mdebug[39m: Unable to resolve module with requireModuleV3 with error: Error: Cannot find module 'selenium-webdriver'
+Require stack:
+- D:\elpais-playwright-bstack\node_modules\browserstack-node-sdk\src\helpers\helper.js
+- D:\elpais-playwright-bstack\node_modules\browserstack-node-sdk\src\bin\setup.js
+2026-08-03 00:36:43 - [34mdebug[39m: requireModuleV2 :: module - selenium-webdriver/package.json, package - selenium-webdriver
+2026-08-03 00:36:43 - [34mdebug[39m: Getting selenium-webdriver/package.json from D:\elpais-playwright-bstack
+2026-08-03 00:36:43 - [34mdebug[39m: selenium-webdriver/package.json doesn't exist at D:\elpais-playwright-bstack
+2026-08-03 00:36:43 - [34mdebug[39m: Getting selenium-webdriver/package.json from path D:\elpais-playwright-bstack
+2026-08-03 00:36:43 - [34mdebug[39m: Getting selenium-webdriver/package.json from null
+2026-08-03 00:36:43 - [34mdebug[39m: Error while loading package. Error: selenium-webdriver/package.json doesn't exist.
+2026-08-03 00:36:43 - [34mdebug[39m: Firing SDK event for funnel data: {"userName":"[REDACTED]","accessKey":"[REDACTED]","event_type":"SDKSetup","detectedFramework":"","optimalHubUrl":[],"event_properties":{"testhub_uuid":"","product_map":{"observability":true,"accessibility":false,"percy":false,"sr_automation":false,"automate":true,"app_automate":false,"lts":false,"central_scanner":false,"lcnc":false},"productMap":{"observability":true,"accessibility":false,"percy":false,"sr_automation":false,"automate":true,"app_automate":false,"lts":false,"central_scanner":false,"lcnc":false},"language_framework":"node-setup","referrer":"nodeagent/1.65.0","frameworkVersion":null,"automationFramework":"selenium","automationFrameworkVersion":null,"language":"nodejs","languageVersion":"v24.18.1","product":["automate","observability"],"buildName":"browserstack build","buildIdentifier":"#${BUILD_NUMBER}","os":"Windows_NT","hostname":"Aasif","isCLIEnabled":false,"seleniumVersion":null}}
+2026-08-03 00:36:43 - [32minfo[39m: Setup completed
+2026-08-03 00:36:43 - [34mdebug[39m: Sending request to https://api.browserstack.com/sdk/v1/event
+2026-08-03 00:36:44 - [34mdebug[39m: Response from https://api.browserstack.com/sdk/v1/event: 200 OK
+2026-08-03 00:36:44 - [34mdebug[39m: API Event SDKSetup response - {"data":{"message":"SDK Event recorded successfully"},"body":"{\"message\":\"SDK Event recorded successfully\"}","statusCode":200}

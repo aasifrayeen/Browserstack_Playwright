@@ -1,0 +1,5 @@
+node_modules/
+Article Images/
+*.jpg
+browserstack.yml
+.env
