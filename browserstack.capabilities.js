@@ -1,7 +1,6 @@
 
 const cp = require('child_process');
 
-// BrowserStack asks for the *local* Playwright version so it can match
 // request/response formats correctly.
 const clientPlaywrightVersion = cp
   .execSync('npx playwright --version')
